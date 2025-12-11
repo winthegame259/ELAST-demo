@@ -1,0 +1,13 @@
+# IDE
+.idea/
+
+# venv
+venv/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# OS 杂项
+.DS_Store
+Thumbs.db
