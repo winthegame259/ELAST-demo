@@ -1,7 +1,6 @@
 # ELAST-Net Demo
 
 本仓库用于展示 **ELAST-Net（Efficient Local-Attention and Sparse Transformer Network）** 的单幅图像去雨效果。  
-⚠️ 注意：本仓库**只包含效果图与对比可视化，不公开模型代码和训练权重**。
 
 ---
 
